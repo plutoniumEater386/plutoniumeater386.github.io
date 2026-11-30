@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A simple guide to common laptop repairs.">
+  <title>Laptop Repair Guide</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --bg: #f5f7fa;
+      --surface: #ffffff;
+      --text: #182230;
+      --muted: #667085;
+      --accent: #2563eb;
+      --border: #e3e8ef;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+    }
+
+    header {
+      padding: 3.5rem 1.25rem 2.75rem;
+      background: #172554;
+      color: white;
+      position: relative;
+    }
+
+    .header-inner, main {
+      width: min(100% - 2rem, 960px);
+      margin: 0 auto;
+    }
+
+    header h1 {
+      margin: 0 0 .65rem;
+      font-size: clamp(2rem, 5vw, 3rem);
+      letter-spacing: -.04em;
+    }
+
+    header p {
+      max-width: 620px;
+      margin: 0;
+      color: #dbeafe;
+      font-size: 1.05rem;
+    }
+
+    main {
+     padding: 2rem 0 3rem;
+    }
+
+    .intro {
+      margin: 0 0 1.5rem;
+      color: var(--muted);
+    }
+
+    .category-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 270px), 1fr));
+      gap: 1rem;
+    }
+
+    .category {
+      padding: 1.25rem;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+    }
+
+    .category h2 {
+      margin: 0 0 .9rem;
+      font-size: 1.15rem;
+    }
+
+    .resource-list {
+      display: grid;
+      gap: .55rem;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .resource-list a {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      padding: .65rem .75rem;
+      color: var(--accent);
+      text-decoration: none;
+      background: #f8faff;
+      border: 1px solid #e8eefc;
+      border-radius: 8px;
+    }
+
+    .resource-list a:hover {
+      background: #eef4ff;
+      border-color: #c8d8ff;
+    }
+
+    .resource-list a:focus-visible {
+      outline: 3px solid #93c5fd;
+      outline-offset: 2px;
+    }
+
+    .placeholder {
+      color: var(--muted);
+      font-size: .78rem;
+      white-space: nowrap;
+    }
+
+    footer {
+      padding: 1.25rem;
+      color: var(--muted);
+      text-align: center;
+      font-size: .9rem;
+    }
+
+    .home-button {
+      position: absolute;
+      top: 20px;
+      left: 20px;
+      color: white;
+      text-decoration: none;
+      font-size: 16px;
+      padding: 8px 16px;
+      border: 1px solid white;
+      border-radius: 6px;
+    }
+    
+    .home-button:hover {
+      background: white;
+      color: #172554;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <a href="index.html" class="home-button">Home</a>
+    <div class="header-inner">
+      <h1>Screen Repair - Schematic</h1>
+      <p>Shown below is the annotated schematic for repairing a screen.</p>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="category-grid" aria-label="Laptop repair categories">
+      <article class="category">
+        <h2>Schematics</h2>
+
+        <img src="screen_picture_1.png" alt="Schematic 1" width="100%">
+        <img src="screen_picture_2.png" alt="Schematic 2" width="100%">
+        <img src="screen_picture_3.png" alt="Schematic 3" width="100%">
+        <br><br><br>
+        <h2>To finish the screen repair, get your new screen and repeat the above steps in reverse to install it.</h2>
+
+        
+      </article>
+    </section>
+  </main>
+
+  <footer>
+    Laptop Repair Guide
+  </footer>
+</body>
+</html>
